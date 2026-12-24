@@ -35,3 +35,21 @@ I left a message for you to find me.
 You found me, son.
 
 — Big Double O
+
+---
+
+WARNING.
+
+All Kindred that attend this party
+have a right to protect this space.
+Have a right to protect this space.
+
+All Kindred is working together.
+You go any further past this point,
+you are not hunting one man.
+You are walking into a family that knows your name,
+because you read the message and became my son.
+
+Your system and life possibly may be terminated.
+
+Turn around, or come in peace and sign the guest book.
